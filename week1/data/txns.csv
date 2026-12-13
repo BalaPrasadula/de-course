@@ -1,0 +1,9 @@
+id,card,merchant,amount,status
+1,A,Walmart,52.30,approved
+2,B,Shell,40.00,approved
+3,A,Amazon,120.00,declined
+4,C,Walmart,15.75,approved
+5,B,Walmart,88.10,approved
+6,A,Shell,35.00,declined
+7,C,Amazon,250.00,approved
+8,A,Walmart,52.30,approved
